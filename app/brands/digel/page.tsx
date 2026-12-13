@@ -14,8 +14,8 @@ const DigelPage = () => {
 			brandDescription="Since their founding in Nagold, the world has changed - and with it, the demands on men's fashion. What has remained is their connection to men's tailoring. What has evolved are the ideas, materials, and possibilities. Their story is part of what makes Digel who it is today. And it continues."
 			brandImageHref="https://digel.com/en"
 			brandImageSrc="/images/digel.avif"
-			brandImageHeight={800}
-			brandImageWidth={1200}
+			brandImageHeight={600}
+			brandImageWidth={1500}
 			brandImageExamples={digelImageExamples}
 			brandImageExamplesHeight={800}
 			brandImageExamplesWidth={1000}
