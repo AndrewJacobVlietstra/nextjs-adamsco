@@ -281,6 +281,10 @@
 		}
 	}
 
+	.thomas-maine-brand-img {
+		@apply 2xl:col-start-2 2xl:col-end-3;
+	}
+
 	/* .white-stuff-brand-img {
 		@apply 2xl:col-start-2 2xl:col-end-3;
 	} */
@@ -290,10 +294,11 @@
 	}
 
 	.logos-container {
-		@apply grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8 justify-items-center brightness-90;
+		@apply grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 auto-rows-fr gap-8 justify-items-center brightness-95;
 	}
 
 	.logo-link {
+		display: flex;
 		background-color: white;
 	}
 
@@ -306,32 +311,25 @@
 		transform: scale(0.9);
 	}
 
+	.digel-brand-logo img,
+	.ethnic-blue-brand-logo img,
+	.green-coast-brand-logo img,
+	.holebrook-brand-logo img,
 	.fidelity-brand-logo img,
 	.mos-mosh-brand-logo img,
 	.saburo-jeans-brand-logo img,
 	.tanta-brand-logo img,
 	.regency-brand-logo img,
 	.thomas-maine-brand-logo img {
-		@apply relative;
+		@apply p-1 self-center;
 	}
 
-	.fidelity-brand-logo img {
-		@apply lg:top-4;
+	.green-coast-brand-logo img {
+		@apply self-center brightness-0;
 	}
-	.mos-mosh-brand-logo img {
-		@apply lg:top-2 xl:top-3;
-	}
-	.saburo-jeans-brand-logo img {
-		@apply lg:top-10 xl:top-14 2xl:top-18;
-	}
-	.tanta-brand-logo img {
-		@apply xl:top-3;
-	}
-	.regency-brand-logo img {
-		@apply xl:top-20;
-	}
-	.thomas-maine-brand-logo img {
-		@apply p-3 lg:top-20;
+
+	.thomas-maine-brand-logo {
+		@apply xl:col-start-2 xl:col-end-3;
 	}
 
 	/* .white-stuff-brand-logo {
